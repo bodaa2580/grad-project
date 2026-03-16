@@ -1,0 +1,15 @@
+/* Profile.css */
+.profile {
+  padding: 20px;
+  background-color: var(--background-color);
+  margin-top: 20px;
+}
+
+h2 {
+  color: var(--primary-color);
+}
+
+p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
