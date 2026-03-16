@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-pg6r3$=^ls9*6an98t@7b87&m6iqc^)&(k@+8!rh9$6=@v$6sd
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -134,3 +134,4 @@ REST_FRAMEWORK = {
         'rest_framework.authentication.TokenAuthentication',
     ],
 }
+
